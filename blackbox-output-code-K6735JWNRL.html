@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy Wonderland</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Toy Wonderland</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#toys">Toys</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home">
+        <h2>Welcome to Fun!</h2>
+        <p>Discover amazing toys for all ages.</p>
+    </section>
+    
+    <section id="toys">
+        <h2>Our Toys</h2>
+        <div class="toy-carousel">
+            <div class="toy-item">
+                <img src="images/toy1.jpg" alt="Action Figure">
+                <h3>Super Hero Action Figure</h3>
+                <p>$19.99</p>
+            </div>
+            <div class="toy-item">
+                <img src="images/toy2.jpg" alt="Puzzle">
+                <h3>Brain Teaser Puzzle</h3>
+                <p>$14.99</p>
+            </div>
+            <!-- Add more toy items as needed -->
+        </div>
+        <button id="next-btn">Next Toy</button>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Toy Wonderland. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
